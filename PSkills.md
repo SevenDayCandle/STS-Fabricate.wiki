@@ -1,0 +1,7 @@
+PSkills are objects that encapsulate individual "effects" in Slay the Spire. Such effects include card effects, potion effects, relic effects, and even monster moves. There are several benefits of using PSkills to characterize effects versus coding effects for specific objects manually:
+
+- PSkills can be re-used over multiple objects. For example, if you want multiple potions to apply powers to a random enemy, you can simply use the PMove_StackPower skill on those potions instead of coding up the targeting logic for each potion separately
+- PSkills generate descriptions for their effects automatically. This means that you don't have to worry about maintaining your card/potion/relic descriptions to match any changes you make to your object's effect. For example, if you added a PMove_StackPower effect to a potion and had it apply Vulnerable to a single enemy, your potion would automatically have the description "Apply X Vulnerable" without you having to mess with its card strings.
+- This will also handle translations automatically, so the potion description will not have to be updated by your translators either
+- PSkills also serve as metadata for the effects they describe. This enables functionality that would be difficult or impossible to code for vanilla STS objects without hardcoding, such as altering effects, negating effects, and copying effects from one object to another.
+- PSkills can be converted into JSON objects and vice versa, allowing you to save them via CustomSavables
