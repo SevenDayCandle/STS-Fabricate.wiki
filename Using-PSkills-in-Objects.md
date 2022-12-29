@@ -1,4 +1,0 @@
-Any object (e.g. card, relic) that relies on PSkills to determine its effects needs to implement the PointerProvider interface. This interface allows skills to refer back to their owner to update their values, and also provides some convenient methods to manage an object's skills. All PointerProviders need to implement the following methods:
-- Skills getSkills(): The Skills object that contains all of the owner's PSkills
-- String getName(): A user-facing moniker for the object. This will usually correspond to the objects "name" field (e.g. name on AbstractCard)
-- String getID(): A system-facing identifier for the object. This will usually correspond to the objects "id" field (e.g. cardID on AbstractCard)
