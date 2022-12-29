@@ -12,6 +12,18 @@ PSkills are objects that encapsulate individual "effects" in Slay the Spire. Suc
 
 Any object (e.g. card, relic) that relies on PSkills to determine its effects needs to implement the PointerProvider interface. This interface allows skills to refer back to their owner to update their values, and also provides some convenient methods to manage an object's skills. All PointerProviders need to implement the following methods:
 
-    Skills getSkills(): The Skills object that contains all of the owner's PSkills
-    String getName(): A user-facing moniker for the object. This will usually correspond to the objects "name" field (e.g. name on AbstractCard)
-    String getID(): A system-facing identifier for the object. This will usually correspond to the objects "id" field (e.g. cardID on AbstractCard)
+- Skills getSkills(): The Skills object that contains all of the owner's PSkills
+- String getName(): A user-facing moniker for the object. This will usually correspond to the objects "name" field (e.g. name on AbstractCard)
+- String getID(): A system-facing identifier for the object. This will usually correspond to the objects "id" field (e.g. cardID on AbstractCard)
+
+## Adding PSkills to your Object
+
+To add a PSkill to your object, use the addUseMove from the PointerProvider interface. The following command will add an effect to your object that makes you draw a card when used:
+```
+addUseMove(PMove.draw(1));
+```
+
+You may also chain together multiple PSkills together to have them executed in tandem. Detailed interactions between such chained Skills are explained later in this Wiki. The following command will add an effect to your object that makes you draw a card when the object is exhausted:
+```
+addUseMove(PCond.onExhaust(), PMove.draw(1));
+```
