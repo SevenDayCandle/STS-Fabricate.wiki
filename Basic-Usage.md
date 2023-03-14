@@ -40,10 +40,24 @@ When you select a card for editing, you will be taken to its Primary Info page, 
 
 ### Image Editor
 
+![image](https://user-images.githubusercontent.com/85974823/225139862-9c59e738-8899-46ae-93eb-d0f39272ba5c.png)
+
+
 ### Attributes Editor
+
+![image](https://user-images.githubusercontent.com/85974823/225139992-f79cdc6e-6bc6-40ed-8dd7-b486b5f92d3e.png)
+
 
 ### Damage/Block Editor
 
+![image](https://user-images.githubusercontent.com/85974823/225140266-4d47155e-5357-4120-aa19-e605a0527827.png)
+
+
 ### Effect Editor
 
+![image](https://user-images.githubusercontent.com/85974823/225140486-8e198e25-1527-49e9-b281-609fc92c54eb.png)
+
+
 ### Power Editor
+
+![image](https://user-images.githubusercontent.com/85974823/225140773-0a6732ad-4bc2-48c7-8f48-c1290966b7d8.png)
