@@ -1,6 +1,6 @@
 ### Using the Card Creator
 
-## Editing a Card
+## Selecting a Card to Edit
 
 To access the card creator, click on the "Customize" option on the main menu and select the card creator in the submenu that pops up.
 
@@ -21,4 +21,9 @@ You may also right-click a card you have already created for additional options:
 * Duplicate to Color: Create a copy of the card underneath a different card color. Incompatible effects will not be carried over
 * Delete: Delete the card
 
-   
+## Editing a Card
+
+![image](https://user-images.githubusercontent.com/85974823/225133466-feb523d0-c1ad-4423-b194-d908b275d1bc.png)
+
+When you select a card for editing, you will be taken to its Primary Info page, which lists basic properties of the card such as its Rarity and Type. Hovering over the dropdowns will provide you on more details about what they do. There are a couple of widgets on this page that are of particular importance:
+
