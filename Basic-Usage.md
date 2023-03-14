@@ -29,11 +29,11 @@ You may also right-click a card you have already created for additional options:
 
 When you select a card for editing, you will be taken to its Primary Info page, which lists basic properties of the card such as its Rarity and Type. Hovering over the dropdowns will provide you on more details about what they do. There are a couple of widgets on this page that are of particular importance:
 
-A. The ID suffix of the card is used to construct its card ID. This ID is used to reference instances of this card in the console (i.e. through the obtaincustom command) as well as the file name it is given when saving the card. Card IDs are generated with the following format: `PCLC_{name_of_card_color}_{id_suffix}`. An ID suffix is automatically generated for you by default when creating a card. You may click this field to edit it, but two cards under the same color CANNOT have the same ID suffix. 
-B. The name of the card as it will appear to the player. Use the Language dropdown to adjust the card's name for different languages. Languages that do not have a name will default to the English name.
-C. This lets you manage alternate upgrade paths for your card. All upgrade paths share the same Primary Info, but their attributes and effects can differ.
-D. This lets you load a card image to use for your card
-E. This undoes the last change you made to your card
-F. This saves all changes made to your card
-G. This discards all changes made to your card
-H. This bar lets you access individual pages to further customize your card's effects.
+* A. The ID suffix of the card is used to construct its card ID. This ID is used to reference instances of this card in the console (i.e. through the obtaincustom command) as well as the file name it is given when saving the card. Card IDs are generated with the following format: `PCLC_{name_of_card_color}_{id_suffix}`. An ID suffix is automatically generated for you by default when creating a card. You may click this field to edit it, but two cards under the same color CANNOT have the same ID suffix. 
+* B. The name of the card as it will appear to the player. Use the Language dropdown to adjust the card's name for different languages. Languages that do not have a name will default to the English name.
+* C. This lets you manage alternate upgrade paths for your card. All upgrade paths share the same Primary Info, but their attributes and effects can differ.
+* D. This lets you load a card image to use for your card
+* E. This undoes the last change you made to your card
+* F. This saves all changes made to your card
+* G. This discards all changes made to your card
+* H. This bar lets you access individual pages to further customize your card's effects.
