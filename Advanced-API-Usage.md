@@ -1,3 +1,5 @@
+# PSkills
+
 ## Introduction
 
 PSkills are objects that encapsulate individual "effects" in Slay the Spire. Such effects include card effects, potion effects, relic effects, and even monster moves. There are several benefits of using PSkills to characterize effects versus coding effects for specific objects manually:
