@@ -1,4 +1,4 @@
-### Using the Card Creator
+# Using the Card Creator
 
 ## Selecting a Card to Edit
 
