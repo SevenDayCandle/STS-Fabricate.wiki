@@ -63,8 +63,13 @@ Note that if you save an image, it will only get written to disk if you save the
 
 ![image](https://user-images.githubusercontent.com/85974823/225140266-4d47155e-5357-4120-aa19-e605a0527827.png)
 
- * Enable: Allow this card to deal damage or give Block. This damage/Block scales off of Strength/Dexterity, respectively.
- * 
+Check the "Enable" checkbox to allow this card to deal damage or give Block. This damage/Block scales off of Strength/Dexterity, respectively. Targeting for damage effects is identical to the card's targeting, while Block effects always target yourself.
+
+Like the Effect Editor, you can chain Conditions, Modifiers, and Effects to the damage and Block effects, although the available effects to choose from are much more limited.
+
+Damage effects have two additional fields:
+ * Attack Type: These affect an Attack's damage calculations as well as its interaction with powers on the target.
+ * Attack VFX: The visual effect that plays on the target when this card is played.
 
 ### Power Editor
 
