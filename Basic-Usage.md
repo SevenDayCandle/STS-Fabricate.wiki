@@ -59,13 +59,25 @@ Note that if you save an image, it will only get written to disk if you save the
 
 ![image](https://user-images.githubusercontent.com/85974823/225140486-8e198e25-1527-49e9-b281-609fc92c54eb.png)
 
+Each custom card can have up to two effects. Every effect consists of a combination of Effects, Modifiers, Conditions, and a Main Condition.
+
+ * Effect: The meat of what the effect actually does (e.g. draw cards, grant powers).
+ * Modifier: Modifies the output of the effect based on some parameter (e.g. number of cards in hand)
+ * Condition: Determines when the effect can activate (e.g. if played when you have an Attack in hand, or when drawn)
+ * Main Condition: A special type of condition whose activation limits apply to all copies of the card
+
+There are a few other fields available on this page to further customize the way the entire effect works:
+
+ * Choices: If an effect consists of multiple Effects, this determine how many of them the player is allowed to activate. When set to 0, all Effects activate
+ * 
+
 ### Damage/Block Editor
 
 ![image](https://user-images.githubusercontent.com/85974823/225140266-4d47155e-5357-4120-aa19-e605a0527827.png)
 
 Check the "Enable" checkbox to allow this card to deal damage or give Block. This damage/Block scales off of Strength/Dexterity, respectively. Targeting for damage effects is identical to the card's targeting, while Block effects always target yourself.
 
-Like the Effect Editor, you can chain Conditions, Modifiers, and Effects to the damage and Block effects, although the available effects to choose from are much more limited.
+You can also chain Conditions, Modifiers, and Effects to the damage and Block effects, although the available effects to choose from are much more limited.
 
 Damage effects have two additional fields:
  * Attack Type: These affect an Attack's damage calculations as well as its interaction with powers on the target.
