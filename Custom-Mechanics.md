@@ -5,6 +5,7 @@ Fabricate includes several new mechanics for usage with your custom cards.
 Tags are card properties that determine what happens when that card is played or is moved between piles. A card's Tags are shown on the top-right corner of a card. Most tags are expended when they are activated. The following tags are available:
 
 --- | --- | ---
+
 Autoplay | This card automatically plays itself when drawn. Does not expend when activated |  `AutoplayField.autoplay` (from StsLib)
 Delayed | When your deck is shuffled (or at the start of battle), this card is put at the bottom |  `DelayedField.value`
 Ephemeral | Once drawn, Purges at the end of turn. | `EphemeralField.value`
