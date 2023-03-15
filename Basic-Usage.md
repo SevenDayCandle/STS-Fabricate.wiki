@@ -10,10 +10,10 @@ You will be taken to a grid that shows all of the custom cards you have created 
 
 ![image](https://user-images.githubusercontent.com/85974823/225131693-a30bdd4d-8ea7-40fc-8b99-2f4cf920a3b9.png)
 
-* **Open Card Folder**: Open the game folder containing your custom-made cards. This is a subdirectory called "custom" in your Slay the Spire game folder.
-* **Reload Cards**: Updates the custom card grid to reflect all of the cards currently in the folder mentioned above. This will REMOVE any cards that have been moved out of the folder
-* **Load From Card**: Create a card using an example template based off of cards in the base game
-* **New Card**: Create a card from a blank slate
+* **_Open Card Folder_**: Open the game folder containing your custom-made cards. This is a subdirectory called "custom" in your Slay the Spire game folder.
+* **_Reload Cards_**: Updates the custom card grid to reflect all of the cards currently in the folder mentioned above. This will REMOVE any cards that have been moved out of the folder
+* **_Load From Card_**: Create a card using an example template based off of cards in the base game
+* **_New Card_**: Create a card from a blank slate
 
 You may also right-click a card you have already created for additional options:
 
