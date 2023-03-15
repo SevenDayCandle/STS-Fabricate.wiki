@@ -17,9 +17,9 @@ You will be taken to a grid that shows all of the custom cards you have created 
 
 You may also right-click a card you have already created for additional options:
 
-* Duplicate: Create a copy of the card with the same card color
-* Duplicate to Color: Create a copy of the card underneath a different card color. Incompatible effects will not be carried over
-* Delete: Delete the card
+* **_Duplicate_**: Create a copy of the card with the same card color
+* **_Duplicate to Color_**: Create a copy of the card underneath a different card color. Incompatible effects will not be carried over
+* **_Delete_**: Delete the card
 
 ## Editing a Card
 
@@ -54,8 +54,8 @@ Note that if you save an image, it will only get written to disk if you save the
 
 ![image](https://user-images.githubusercontent.com/85974823/225139992-f79cdc6e-6bc6-40ed-8dd7-b486b5f92d3e.png)
 
- * Tags: In the dropdown, the left-hand number signfies the number of uses the Tag has while un-upgraded, while the right-hand number determines the number of uses for the upgraded card. For more information on how Tags work, see https://github.com/SevenDayCandle/STS-CardEditor/wiki/Custom-Mechanics#tags.
- * Attribute Editors (Damage, Block, Damage Ct., etc.): The top value signifies the base amount of this stat. The bottom value signifies the amount that this stat is increased per upgrade level.
+ * **_Tags_**: In the dropdown, the left-hand number signfies the number of uses the Tag has while un-upgraded, while the right-hand number determines the number of uses for the upgraded card. For more information on how Tags work, see https://github.com/SevenDayCandle/STS-CardEditor/wiki/Custom-Mechanics#tags.
+ * **_Attribute Editors_** (Damage, Block, Damage Ct., etc.): The top value signifies the base amount of this stat. The bottom value signifies the amount that this stat is increased per upgrade level.
 
 ### Effect Editor
 
@@ -63,17 +63,17 @@ Note that if you save an image, it will only get written to disk if you save the
 
 Each custom card can have up to two effects. Every effect consists of a combination of Sub-Effect, Modifiers, Conditions, and a Main Condition.
 
- * Sub-Effect: The meat of what the effect actually does (e.g. draw cards, grant powers).
- * Modifier: Modifies the output of the effect based on some parameter (e.g. number of cards in hand)
- * Condition: Determines when the effect can activate (e.g. if played when you have an Attack in hand, or when drawn)
- * Main Condition: A special type of condition whose activation limits apply to all copies of the card
+ * **_Sub-Effect_**: The meat of what the effect actually does (e.g. draw cards, grant powers).
+ * **_Modifier_**: Modifies the output of the effect based on some parameter (e.g. number of cards in hand)
+ * **_Condition_**: Determines when the effect can activate (e.g. if played when you have an Attack in hand, or when drawn)
+ * **_Main Condition_**: A special type of condition whose activation limits apply to all copies of the card
 
 There are a few other fields available on this page to further customize the way the entire effect works:
 
- * Choices: If an effect consists of multiple Sub-Effects, this determine how many of them the player is allowed to activate. When set to 0, all Sub-Effects activate.
- * If/Else: If an effect consists of multiple Sub-Effects, the first Sub-Effect will be used if all the Conditions are met. Otherwise, the second Sub_effect will be used.
- * Or: By default, if an effect consists of multiple Conditions, all of them must pass for the effect to activate. This option makes it so that only one of them must pass for the effect to activate.
- * Turn Delay: The effect will be executed after the specified number of turns (at the start of your turn).
+ * **_Choices_**: If an effect consists of multiple Sub-Effects, this determine how many of them the player is allowed to activate. When set to 0, all Sub-Effects activate.
+ * **_If/Else_**: If an effect consists of multiple Sub-Effects, the first Sub-Effect will be used if all the Conditions are met. Otherwise, the second Sub_effect will be used.
+ * **_Or_**: By default, if an effect consists of multiple Conditions, all of them must pass for the effect to activate. This option makes it so that only one of them must pass for the effect to activate.
+ * **_Turn Delay_**: The effect will be executed after the specified number of turns (at the start of your turn).
 
 ### Damage/Block Editor
 
@@ -84,8 +84,8 @@ Check the "Enable" checkbox to allow this card to deal damage or give Block. Thi
 You can also chain Conditions, Modifiers, and Sub-Effects to the damage and Block effects, although the available options to choose from are much more limited.
 
 Damage effects have two additional fields:
- * Attack Type: These affect an Attack's damage calculations as well as its interaction with powers on the target.
- * Attack VFX: The visual effect that plays on the target when this card is played.
+ * **_Attack Type_**: These affect an Attack's damage calculations as well as its interaction with powers on the target.
+ * **_Attack VFX_**: The visual effect that plays on the target when this card is played.
 
 ### Power Editor
 
@@ -95,13 +95,13 @@ The Power Editor allows you to define a custom Power that can be applied with th
 
 Like effects, powers consist of Sub-Effect, Modifiers, and Conditions, although they cannot have a Main Condition. Instead, they have an additional required field called a Trigger, which determines how the Power is activated. There are two types of Triggers:
 
- * Interactable: Click on the power to activate the effect once per turn, provided that the conditions are met (e.g. paying Energy)
- * When: The power will trigger whenever a specified condition is met (e.g. whenever you Exhaust a card)
+ * **_Interactable_**: Click on the power to activate the effect once per turn, provided that the conditions are met (e.g. paying Energy)
+ * **_When_**: The power will trigger whenever a specified condition is met (e.g. whenever you Exhaust a card)
 
 There are a few other fields available on this page to further customize the way the entire effect works:
- * Uses: The number of times this power can activate. If it is at -1, then it can be activated any number of times.
- * Choices: Identical to effects
- * If/Else: Identical to effects
- * Or: Identical to effects
+ * **_Uses_**: The number of times this power can activate. If it is at -1, then it can be activated any number of times.
+ * **_Choices_**: Identical to effects
+ * **_If/Else_**: Identical to effects
+ * **_Or_**: Identical to effects
 
 Once you have created your power, click on one of the "Add to Effect" buttons to add a special Sub-Effect to the corresponding effect that applies this power. You will then be able to choose which targets the effect will apply the power to, as well as how many turns it will last.
