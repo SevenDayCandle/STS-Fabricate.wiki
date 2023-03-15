@@ -4,7 +4,7 @@
 
 To access the card creator, click on the "Customize" option on the main menu and select the card creator in the submenu that pops up.
 
-![image](https://user-images.githubusercontent.com/85974823/225131607-0fa421f5-9710-40b4-ae2b-3d5c86391938.png)
+![image](https://user-images.githubusercontent.com/85974823/225404372-d69ed98f-7ce1-46a5-873e-ca61f90af394.png)
 
 You will be taken to a grid that shows all of the custom cards you have created for each character. There are several options for you to take on this page.
 
@@ -105,3 +105,6 @@ There are a few other fields available on this page to further customize the way
  * **_Or_**: Identical to effects
 
 Once you have created your power, click on one of the "Add to Effect" buttons to add a special Sub-Effect to the corresponding effect that applies this power. You will then be able to choose which targets the effect will apply the power to, as well as how many turns it will last.
+
+![image](https://user-images.githubusercontent.com/85974823/225404624-9306f1f8-8ed0-4ccc-b412-bf0f3bf8e904.png)
+
