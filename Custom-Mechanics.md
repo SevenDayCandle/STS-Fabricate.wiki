@@ -8,7 +8,7 @@ Tag | Description | Field | Expends?
 --- | --- | --- | ---
 Autoplay | This card automatically plays itself when drawn |  `AutoplayField.autoplay` (from StsLib) | No
 Delayed | When your deck is shuffled (or at the start of battle), this card is put at the bottom |  `DelayedField.value` | Yes
-Ephemeral | Once drawn, Purges at the end of turn | `EphemeralField.value` | No
+Ephemeral | Once drawn, Purges at the end of turn or when played | `EphemeralField.value` | No
 Ethereal | Identical to base game Ethereal | Base Game field | No
 Exhaust | The card moves to your Exhaust pile after this tag is expended | `ExhaustiveField.ExhaustiveFields.exhaustive` (from StsLib) | Yes
 Fleeting | This card Purges and is removed from your deck on use | `FleetingField.fleeting` | No
