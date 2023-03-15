@@ -55,15 +55,16 @@ Note that if you save an image, it will only get written to disk if you save the
  * Tags: In the dropdown, the left-hand number signfies the number of uses the Tag has while un-upgraded, while the right-hand number determines the number of uses for the upgraded card. For more information on how Tags work, see https://github.com/SevenDayCandle/STS-CardEditor/wiki/Custom-Mechanics#tags.
  * Attribute Editors (Damage, Block, Damage Ct., etc.): The top value signifies the base amount of this stat. The bottom value signifies the amount that this stat is increased per upgrade level.
 
-### Damage/Block Editor
-
-![image](https://user-images.githubusercontent.com/85974823/225140266-4d47155e-5357-4120-aa19-e605a0527827.png)
-
-
 ### Effect Editor
 
 ![image](https://user-images.githubusercontent.com/85974823/225140486-8e198e25-1527-49e9-b281-609fc92c54eb.png)
 
+### Damage/Block Editor
+
+![image](https://user-images.githubusercontent.com/85974823/225140266-4d47155e-5357-4120-aa19-e605a0527827.png)
+
+ * Enable: Allow this card to deal damage or give Block. This damage/Block scales off of Strength/Dexterity, respectively.
+ * 
 
 ### Power Editor
 
