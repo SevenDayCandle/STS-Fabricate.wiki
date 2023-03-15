@@ -42,6 +42,11 @@ When you select a card for editing, you will be taken to its Primary Info page, 
 
 ![image](https://user-images.githubusercontent.com/85974823/225139862-9c59e738-8899-46ae-93eb-d0f39272ba5c.png)
 
+This editor allows you to load an image from an existing card, a file on your computer, or your clipboard. Any image format that is compatible with the java.awt.Image class (e.g. PNG, JPG, BMP) will work.
+
+After loading a card, you can use the scrollbar to zoom in or out to adjust the portion of the image that will be used for the card.
+
+Note that if you save an image, it will only get written to disk if you save the card as well.
 
 ### Attributes Editor
 
