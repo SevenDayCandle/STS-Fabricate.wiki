@@ -55,3 +55,13 @@ PMod | A modifier that modifies the amounts of its children PSkills based on som
 PCond | A gatekeeper that only allows its children to execute if some condition is met
 PDelay | A gatekeeper that delays the execution of its children by some amount of turns
 PPrimary | A special PSkill that determines when and where it is allowed to be placed
+
+# EffekseerEFK
+
+This class allows you to define an Effekseer resource that can be played with the EffekseerEffect game effect. Define an EffekseerEFK as follows:
+
+```
+EffekseerEFK MYEFFECT = new EffekseerEFK({path_to_effekseer_efk});
+```
+
+- path_to_effekseer_efk: The relative path in your mod jar that points to the EFK file to load. See https://github.com/SevenDayCandle/STS-EUI/wiki/Using-Effekseer-Animations for more information
