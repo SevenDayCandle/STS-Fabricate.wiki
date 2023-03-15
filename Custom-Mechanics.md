@@ -26,3 +26,7 @@ Unplayable | Cannot be played | `UnplayableField.value` | No
 # Keywords
 
 Fabricate introduces several new keywords for effects.
+
+Keyword | Description
+--- | ---
+Scout | Draw cards, then put that many cards on the top of draw pile
