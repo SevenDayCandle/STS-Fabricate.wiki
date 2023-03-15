@@ -15,7 +15,7 @@ Fleeting | This card Purges and is removed from your deck on use | `FleetingFiel
 Fragile | This card Exhausts when in your hand while you play another card | `FragileField.value` | No
 Grave | Start each combat with this card in your discard pile | `GraveField.grave` (from StsLib) | No
 Haste | When drawn, draw a card | `HasteField.value` | Yes
-Innate | When your deck is shuffled (or at the start of battle), this card is put at the top | `InnateField.value` | Yes
+Innate | When your deck is shuffled (or at the start of battle), this card is put at the top. When this tag is set to 1, behaves identically to the base game Innate | `InnateField.value` | Yes
 Loyal | If the card would go to your discard pile, move it to your draw pile instead | `LoyalField.value` | Yes
 Persist | Only discards after a certain number of uses each turn | `PersistFields.setBaseValue` method | No
 Purge | Once expended, this card is removed until end of combat | `PurgeField.value` | Yes
