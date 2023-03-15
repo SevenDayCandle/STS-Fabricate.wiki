@@ -102,4 +102,4 @@ There are a few other fields available on this page to further customize the way
  * If/Else: Identical to effects
  * Or: Identical to effects
 
-Once you have created your power, click on one of the "Add to Effect" buttons to add a special Sub-Effect to the corresponding effect that applies this power. You will then be able to choose who will receive this power, as well as how many turns it will last.
+Once you have created your power, click on one of the "Add to Effect" buttons to add a special Sub-Effect to the corresponding effect that applies this power. You will then be able to choose which targets the effect will apply the power to, as well as how many turns it will last.
