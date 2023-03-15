@@ -29,3 +29,12 @@ You may also chain together multiple PSkills together to have them executed in t
 ```
 addUseMove(PCond.onExhaust(), PMove.draw(1));
 ```
+
+## Types of PSkills
+
+PSkills can be broadly categorized into five main categories:
+ * PMove
+ * PMod
+ * PCond
+ * PDelay
+ * PPrimary
