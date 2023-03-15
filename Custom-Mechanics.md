@@ -29,4 +29,10 @@ Fabricate introduces several new keywords for effects.
 
 Keyword | Description
 --- | ---
+Chance | Activates with a certain probability
+Cycle | Discard cards, then draw that same amount
+Reshuffle | Move cards to your draw pile
 Scout | Draw cards, then put that many cards on the top of draw pile
+Spread | Copy a power from a target to another target
+Stabilize | Prevent a turn-based power from decreasing this turn
+Starter | Activates if the card is the first card played this turn
