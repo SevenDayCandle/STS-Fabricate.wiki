@@ -10,7 +10,7 @@ Autoplay | This card automatically plays itself when drawn |  `AutoplayField.aut
 Delayed | When your deck is shuffled (or at the start of battle), this card is put at the bottom |  `DelayedField.value` | Yes
 Ephemeral | Once drawn, Purges at the end of turn or when played | `EphemeralField.value` | No
 Ethereal | Identical to base game Ethereal | Base Game field | No
-Exhaust | The card moves to your Exhaust pile after this tag is expended | `ExhaustiveField.ExhaustiveFields.exhaustive` (from StsLib) | Yes
+Exhaust | The card moves to your Exhaust pile after this tag is expended. When this tag is set to 1, behaves identically to the base game Exhaust | `ExhaustiveField.ExhaustiveFields.exhaustive` (from StsLib) | Yes
 Fleeting | This card Purges and is removed from your deck on use | `FleetingField.fleeting` | No
 Fragile | This card Exhausts when in your hand while you play another card | `FragileField.value` | No
 Grave | Start each combat with this card in your discard pile | `GraveField.grave` (from StsLib) | No
