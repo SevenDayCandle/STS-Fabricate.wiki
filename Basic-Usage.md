@@ -108,3 +108,10 @@ Once you have created your power, click on one of the "Add to Effect" buttons to
 
 ![image](https://user-images.githubusercontent.com/85974823/225404624-9306f1f8-8ed0-4ccc-b412-bf0f3bf8e904.png)
 
+# Using Custom Cards in Runs
+
+There are four main ways to access custom cards in your runs:
+1. The custom run menu has a checkbox called "Custom Cards" that lets you use all custom cards created for your selected character for that run.
+2. The "Enable Custom Cards in Normal Runs" option in the Mod Settings menu lets you use all custom cards created for the current character in your runs.
+3. Use the "obtaincustom" Basemod console command.
+4. If you have ImGUI enabled, select your custom card in its card spawning panel.
