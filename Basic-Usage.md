@@ -59,17 +59,19 @@ Note that if you save an image, it will only get written to disk if you save the
 
 ![image](https://user-images.githubusercontent.com/85974823/225140486-8e198e25-1527-49e9-b281-609fc92c54eb.png)
 
-Each custom card can have up to two effects. Every effect consists of a combination of Effects, Modifiers, Conditions, and a Main Condition.
+Each custom card can have up to two effects. Every effect consists of a combination of Sub-Effect, Modifiers, Conditions, and a Main Condition.
 
- * Effect: The meat of what the effect actually does (e.g. draw cards, grant powers).
+ * Sub-Effect: The meat of what the effect actually does (e.g. draw cards, grant powers).
  * Modifier: Modifies the output of the effect based on some parameter (e.g. number of cards in hand)
  * Condition: Determines when the effect can activate (e.g. if played when you have an Attack in hand, or when drawn)
  * Main Condition: A special type of condition whose activation limits apply to all copies of the card
 
 There are a few other fields available on this page to further customize the way the entire effect works:
 
- * Choices: If an effect consists of multiple Effects, this determine how many of them the player is allowed to activate. When set to 0, all Effects activate
- * 
+ * Choices: If an effect consists of multiple Sub-Effects, this determine how many of them the player is allowed to activate. When set to 0, all Sub-Effects activate.
+ * If/Else: If an effect consists of multiple Sub-Effects, the first Sub-Effect will be used if all the Conditions are met. Otherwise, the second Sub_effect will be used.
+ * Or: By default, if an effect consists of multiple Conditions, all of them must pass for the effect to activate. This option makes it so that only one of them must pass for the effect to activate.
+ * Turn Delay: The effect will be executed after the specified number of turns (at the start of your turn).
 
 ### Damage/Block Editor
 
@@ -77,7 +79,7 @@ There are a few other fields available on this page to further customize the way
 
 Check the "Enable" checkbox to allow this card to deal damage or give Block. This damage/Block scales off of Strength/Dexterity, respectively. Targeting for damage effects is identical to the card's targeting, while Block effects always target yourself.
 
-You can also chain Conditions, Modifiers, and Effects to the damage and Block effects, although the available effects to choose from are much more limited.
+You can also chain Conditions, Modifiers, and Sub-Effects to the damage and Block effects, although the available options to choose from are much more limited.
 
 Damage effects have two additional fields:
  * Attack Type: These affect an Attack's damage calculations as well as its interaction with powers on the target.
@@ -86,3 +88,18 @@ Damage effects have two additional fields:
 ### Power Editor
 
 ![image](https://user-images.githubusercontent.com/85974823/225140773-0a6732ad-4bc2-48c7-8f48-c1290966b7d8.png)
+
+The Power Editor allows you to define a custom Power that can be applied with the card's effects. Each custom card can have up to two powers.
+
+Like effects, powers consist of Sub-Effect, Modifiers, and Conditions, although they cannot have a Main Condition. Instead, they have an additional required field called a Trigger, which determines how the Power is activated. There are two types of Triggers:
+
+ * Interactable: Click on the power to activate the effect once per turn, provided that the conditions are met (e.g. paying Energy)
+ * When: The power will trigger whenever a specified condition is met (e.g. whenever you Exhaust a card)
+
+There are a few other fields available on this page to further customize the way the entire effect works:
+ * Uses: The number of times this power can activate. If it is at -1, then it can be activated any number of times.
+ * Choices: Identical to effects
+ * If/Else: Identical to effects
+ * Or: Identical to effects
+
+Once you have created your power, click on one of the "Add to Effect" buttons to add a special Sub-Effect to the corresponding effect that applies this power. You will then be able to choose who will receive this power, as well as how many turns it will last.
