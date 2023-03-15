@@ -27,19 +27,31 @@ To add a PSkill to your object, use the addUseMove from the PointerProvider inte
 addUseMove(PMove.draw(1));
 ```
 
-You may also chain together multiple PSkills together to have them executed in tandem. Detailed interactions between such chained Skills are explained later in this Wiki. The following command will add an effect to your object that makes you draw a card when the object is exhausted:
+You may also chain together multiple PSkills together to have them executed in tandem. The following command will add an effect to your object that makes you draw a card when the object is exhausted:
 ```
 addUseMove(PCond.onExhaust(), PMove.draw(1));
 ```
 
-## Types of PSkills
+## Structure of a PSkill
+
+PSkills contain many fields that allow one to customize them to their liking. The most important fields are listed below:
+
+Name | Description
+--- | ---
+amount | A numerical value used to determine the magnitude of the PSkill's effect
+childEffect | Another PSkill that is chained to this PSkill. It is normally executed after the parent PSkill is done executing
+data | Metadata on this PSkill, including its ID, class, and available fields
+extra | Another numerical value used to determine the magnitude of the PSkill's effect
+fields | Additional information that this PSkill uses to determine its effects. The exact contents are determined by its data field
+parent | Another PSkill that this PSkill is chained to (i.e. the reverse of childEffect)
+source | An entity that calls this PSkill. Among other things, this is used to determine base skill amounts and check for valid targets
 
 PSkills can be broadly categorized into five main categories:
 
 Name | Description
 --- | ---
-PMove | 
-PMod | 
-PCond | 
-PDelay | 
-PPrimary | 
+PMove | A granular game action (e.g. drawing cards)
+PMod | A modifier that modifies the amounts of its children PSkills based on some game state
+PCond | A gatekeeper that only allows its children to execute if some condition is met
+PDelay | A gatekeeper that delays the execution of its children by some amount of turns
+PPrimary | A special PSkill that determines when and where it is allowed to be placed
