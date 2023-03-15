@@ -33,8 +33,11 @@ addUseMove(PCond.onExhaust(), PMove.draw(1));
 ## Types of PSkills
 
 PSkills can be broadly categorized into five main categories:
- * PMove
- * PMod
- * PCond
- * PDelay
- * PPrimary
+
+Name | Description
+--- | ---
+PMove | 
+PMod | 
+PCond | 
+PDelay | 
+PPrimary | 
