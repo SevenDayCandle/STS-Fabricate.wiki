@@ -31,10 +31,10 @@ Keyword | Description
 --- | ---
 Chance | Activates with a certain probability
 Cycle | Discard cards, then draw that same amount (identical to the Animator's Cycle)
-Limited | Main Condition that can only be activated once per battle (identical to the Animator's Limited)
+Limited | Can only be activated once per battle (identical to the Animator's Limited)
 Reshuffle | Move cards to your draw pile
 Scout | Draw cards, then put that many cards on the top of draw pile
-Semi-Limited | Main Condition that can only be activated once per turn (identical to the Animator's Semi-Limited)
+Semi-Limited | Can only be activated once per turn (identical to the Animator's Semi-Limited)
 Spread | Copy a power from a target to another target
 Stabilize | Prevent a turn-based power from decreasing this turn
-Starter | Activates if the card is the first card played this turn
+Starter | Activates if the card is the first card played this turn (identical to the Animator's Starter)
