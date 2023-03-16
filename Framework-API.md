@@ -6,7 +6,7 @@ This class characterizes a custom card that has been loaded from a JSON file. If
 
 ```
 CustomCardFileProvider provider = ...;
-PCLCustomCardSlot.subscribe(provider);
+PCLCustomCardSlot.addProvider(provider);
 ```
 
 Your provider must implement a method called `getCardFolder`, which returns a FileHandle that points to a folder that contains your custom cards.
