@@ -115,3 +115,9 @@ There are four main ways to access custom cards in your runs:
 2. The "Enable Custom Cards in Normal Runs" option in the Mod Settings menu lets you use all custom cards created for the current character in your runs.
 3. Use the "obtaincustom" Basemod console command.
 4. If you have ImGUI enabled, select your custom card in its card spawning panel.
+
+# Exporting Custom Cards
+
+When you save a custom card, its data will be placed in a subdirectory in your game folder called `custom`. There will be two files corresponding to your card whose name is equivalent to that card's ID: a JSON file containing the actual card data, and a PNG file containing the card's image.
+
+All JSON files in this directory are read when the game is first loaded, when clicking on the "Reload Cards" button on the custom card selection screen, or when the reloadcustoms Basemod console command is used. If the latter two options are used, cards that are no longer backed by a JSON file will be deleted. Cards do not need to have a PNG image to be loaded; they will be given a placeholder image in this instance.
