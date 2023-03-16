@@ -89,12 +89,15 @@ PCLCard is a subclass of AbstractCard extending EditorCard that has built-in int
 
 Name | Type | Description
 --- | --- | ---
-auxiliaryData | PCLCardSaveData | Additional save data stored with this card, which may include modified stats and external information
-data | PCLCardData | Metadata about this card (e.g. base stats, rarity, type) that is shared amongst all copies of this card. All PCLCards are required to have this field
-skills | Skills | The skills object that determines this card's effects
-tooltips | ArrayList<EUITooltip> | A list of EUITooltips that are shown when hovering over this card
+auxiliaryData | PCLCardSaveData | Additional save data stored with this card, which may include modified stats and external information. Created by default for all PCLCards.
+data | PCLCardData | Metadata about this card (e.g. base stats, rarity, type) that is shared amongst all copies of this card. All PCLCards are required to have this field.
+skills | Skills | The skills object that determines this card's effects. Created by default for all PCLCards.
+tooltips | ArrayList<EUITooltip> | A list of EUITooltips that are shown when hovering over this card.
 
-**NOTE:** PCLCard renders its tips through EUI via its `tooltips` field instead of using the base game tips array. As such, the `tips` array will be empty.
+**Implementation Notes:**
+- PCLCard renders its tips through EUI via its `tooltips` field instead of using the base game tips array. As such, the `tips` array will be empty on PCLCards.
+- When viewing a PCLCard in the single card view pop-up, an alternate version of this pop-up will be used that can properly render this card. Mods that make changes to the base single card view pop-up screen will be ignored for PCLCards
+- PCLCard deliberately does not extend Basemod's CustomCard class due to differences in the way card rendering and resource loading is handled.
 
 # EffekseerEFK
 
