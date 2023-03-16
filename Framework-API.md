@@ -85,7 +85,7 @@ Name | Return Type | Description
 
 # PCLCard
 
-PCLCard is a subclass of AbstractCard that has built-in integration with the PSkill framework. 
+PCLCard is a subclass of AbstractCard extending EditorCard that has built-in integration with the Fabricate framework. Custom cards that are created through the in-game card editor or loaded through a CustomCardFileProvider are built using this card class.
 
 # EffekseerEFK
 
