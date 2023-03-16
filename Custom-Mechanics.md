@@ -25,6 +25,8 @@ Recast | At the start of your next turn, play an Ephemeral copy of this card tha
 Retain | Not discarded at the end of your turn | `RetainField.value` | Yes
 Unplayable | Cannot be played | `UnplayableField.value` | No
 
+By default, tags will be displayed on the top-right corner of a card as a symbol. If you wish to have them in the card description instead, check the "Display Card Tags in Description" option in this mod's Settings menu.
+
 # Keywords
 
 Fabricate introduces several new keywords for effects.
