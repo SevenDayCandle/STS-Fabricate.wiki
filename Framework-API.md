@@ -9,7 +9,7 @@ Name | Variables | Description
 VisibleCard | N/A | Automatically registers a card extending AbstractCard with BaseMod. This class MUST have a constructor with no parameters
 VisiblePotion | N/A | Automatically registers a potion extending AbstractPotion with BaseMod. This class MUST have a constructor with no parameters
 VisibleRelic | N/A | Automatically registers a relic extending AbstractRelic with BaseMod. This class MUST have a constructor with no parameters
-VisibleSkill | data (String) | Registers a PSkill with Fabricate to allow it to be selectable in the card creator. See https://github.com/SevenDayCandle/STS-CardEditor/wiki/Framework-API#adding-a-new-pskill for more details.
+VisibleSkill | `data` (String) | Registers a PSkill with Fabricate to allow it to be selectable in the card creator. See https://github.com/SevenDayCandle/STS-CardEditor/wiki/Framework-API#adding-a-new-pskill for more details. `data` defaults to "DATA" if omitted.
 
 # PCLCustomCardSlot
 
