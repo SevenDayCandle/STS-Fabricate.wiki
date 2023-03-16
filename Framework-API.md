@@ -97,7 +97,7 @@ tooltips | ArrayList<EUITooltip> | A list of EUITooltips that are shown when hov
 **Implementation Notes:**
 - PCLCard renders its tips through EUI via its `tooltips` field instead of using the base game tips array. As such, the `tips` array will be empty on PCLCards.
 - When viewing a PCLCard in the single card view pop-up, an alternate version of this pop-up will be used that can properly render this card. Mods that make changes to the base single card view pop-up screen will be ignored for PCLCards
-- PCLCard deliberately does not extend Basemod's CustomCard class due to differences in the way card rendering and resource loading is handled. If your cards require functionality provided by CustomCard, you will need to create a separate card class extending CustomCard that implements the EditorCard interface.
+- PCLCard does not extend Basemod's CustomCard class due to differences in the way card rendering and resource loading is handled. If your cards require functionality provided by CustomCard, you will need to create a separate card class extending CustomCard that implements the EditorCard interface.
 
 # EffekseerEFK
 
