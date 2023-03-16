@@ -35,7 +35,11 @@ PSkills are objects that encapsulate individual "effects" in Slay the Spire. Suc
 - PSkills also serve as metadata for the effects they describe. This enables functionality that would be difficult or impossible to code for vanilla STS objects without hardcoding, such as altering effects, negating effects, and copying effects from one object to another.
 - PSkills can be converted into JSON objects and vice versa, allowing you to save them via CustomSavables
 
+## Adding a new PSkill
+
 Adding a new PSkill is as simple as defining the class and annotating it with `@VisibleSkill`. See See https://github.com/SevenDayCandle/STS-CardEditor/wiki/Framework-API#introduction for more details.
+
+For examples on how a PSkill class is created, check out classes like this: https://github.com/SevenDayCandle/STS-CardEditor/blob/master/src/main/java/pinacolada/skills/skills/base/moves/PMove_Exhaust.java
 
 ## Setting up your Object to use PSkills
 
