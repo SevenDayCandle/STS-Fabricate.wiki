@@ -9,7 +9,7 @@ Name | Variables | Description
 VisibleCard | N/A | Automatically registers a card extending AbstractCard with BaseMod. This class MUST have a constructor with no parameters
 VisiblePotion | N/A | Automatically registers a potion extending AbstractPotion with BaseMod. This class MUST have a constructor with no parameters
 VisibleRelic | N/A | Automatically registers a relic extending AbstractRelic with BaseMod. This class MUST have a constructor with no parameters
-VisibleSkill | data (String) | Registers a PSkill with Fabricate to allow it to be selectable in the card creator. It MUST have a static PSkillData field whose name matches the value of data. If data is omitted, the field will need to have the name "DATA". See https://github.com/SevenDayCandle/STS-CardEditor/wiki/Framework-API#introduction for more info.
+VisibleSkill | data (String) | Registers a PSkill with Fabricate to allow it to be selectable in the card creator. It MUST have a static PSkillData field whose name matches the value of data. If data is omitted, the field will need to have the name "DATA".
 
 # PCLCustomCardSlot
 
@@ -34,6 +34,8 @@ PSkills are objects that encapsulate individual "effects" in Slay the Spire. Suc
 - This will also handle translations automatically, so the potion description will not have to be updated by your translators either
 - PSkills also serve as metadata for the effects they describe. This enables functionality that would be difficult or impossible to code for vanilla STS objects without hardcoding, such as altering effects, negating effects, and copying effects from one object to another.
 - PSkills can be converted into JSON objects and vice versa, allowing you to save them via CustomSavables
+
+Adding a new PSkill is as simple as defining the class and annotating it with `@VisibleSkill`. See See https://github.com/SevenDayCandle/STS-CardEditor/wiki/Framework-API#introduction for more details.
 
 ## Setting up your Object to use PSkills
 
