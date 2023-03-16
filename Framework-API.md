@@ -1,5 +1,16 @@
 _This page is currently incomplete._
 
+# Annotations
+
+Fabricate introduces several new annotations to quickly register components with the game within a single class file:
+
+Name | Variables | Description
+--- | --- |---
+VisibleCard | N/A | Automatically registers a card extending AbstractCard with BaseMod. This class MUST have a constructor with no parameters
+VisiblePotion | N/A | Automatically registers a potion extending AbstractPotion with BaseMod. This class MUST have a constructor with no parameters
+VisibleRelic | N/A | Automatically registers a relic extending AbstractRelic with BaseMod. This class MUST have a constructor with no parameters
+VisibleSkill | data (String) | Registers a PSkill with Fabricate to allow it to be selectable in the card creator. It MUST have a static PSkillData field whose name matches the value of data. If data is omitted, the field will need to have the name "DATA"
+
 # PCLCustomCardSlot
 
 This class characterizes a custom card that has been loaded from a JSON file. If you have JSON files that you have created with Fabricate, you can have them loaded by Fabricate whenever it reloads its custom cards by subscribing a CustomCardFileProvider:
