@@ -70,6 +70,23 @@ PCond | A gatekeeper that only allows its children to execute if some condition 
 PDelay | A gatekeeper that delays the execution of its children by some amount of turns
 PPrimary | A special PSkill that determines when and where it is allowed to be placed
 
+# EditorCard
+
+In order to make your card class be editable with the card creator, it must implement the EditorCard interface. This interface extends the PointerProvider interface, meaning that your class must supply a Skills object that determines its card effects. You are also required to implement the following fields:
+
+Name | Return Type | Description
+--- | --- | ---
+`getPortraitImageTexture` | Texture | Fetches the texture to be used for your card's image
+`hitCount` | int | The variable that determines how many times an attack hits
+`hitCountBase` | int | The base amount of hitCount (i.e. what value is used a base to calculate the final hitCount)
+`rightCount` | int | The variable that determines how many times a Block effect is executed
+`rightCountBase` | int | The base amount of rightCount (i.e. what value is used a base to calculate the final rightCount)
+`loadImage` | void | The process that the card uses to load an image from a file path
+
+# PCLCard
+
+PCLCard is a subclass of AbstractCard that has built-in integration with the PSkill framework. 
+
 # EffekseerEFK
 
 This class allows you to define an Effekseer resource that can be played with the EffekseerEffect game effect. Define an EffekseerEFK as follows:
