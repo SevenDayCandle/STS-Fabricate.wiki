@@ -35,12 +35,6 @@ PSkills are objects that encapsulate individual "effects" in Slay the Spire. Suc
 - PSkills also serve as metadata for the effects they describe. This enables functionality that would be difficult or impossible to code for vanilla STS objects without hardcoding, such as altering effects, negating effects, and copying effects from one object to another.
 - PSkills can be converted into JSON objects and vice versa, allowing you to save them via CustomSavables
 
-## Adding a new PSkill
-
-Adding a new PSkill is as simple as defining the class and annotating it with `@VisibleSkill`. See See https://github.com/SevenDayCandle/STS-CardEditor/wiki/Framework-API#introduction for more details.
-
-For examples on how a PSkill class is created, check out classes like this: https://github.com/SevenDayCandle/STS-CardEditor/blob/master/src/main/java/pinacolada/skills/skills/base/moves/PMove_Exhaust.java
-
 ## Setting up your Object to use PSkills
 
 Any object (e.g. card, relic) that relies on PSkills to determine its effects needs to implement the PointerProvider interface. This interface allows skills to refer back to their owner to update their values, and also provides some convenient methods to manage an object's skills. All PointerProviders need to implement the following methods:
@@ -86,6 +80,16 @@ PMod | A modifier that modifies the amounts of its children PSkills based on som
 PCond | A gatekeeper that only allows its children to execute if some condition is met
 PDelay | A gatekeeper that delays the execution of its children by some amount of turns
 PPrimary | A special PSkill that determines when and where it is allowed to be placed
+
+## Adding a new PSkill
+
+To register your PSkill with Fabricate to have it available for cards to use, your PSkill class must meet a few requirements:
+- Your class must be annotated with `@VisibleSkill`. You may optionally provide the String field `data`, which will default to "DATA" if omitted.
+- It must have a static PSkillData field whose name matches the value of the `data` field in the `@VisibleSkill` annotation and whose generic parameter type T matches that of your PSkill class (i.e. type T)
+- It must have an empty constructor. You should be passing in your class's static PSkillData field into a super call here.
+- It must have a constructor that takes in a single PSkillSaveData argument, or your PSkill will not be able to be deserialized
+
+For examples on how a PSkill class is created, check out classes like this: https://github.com/SevenDayCandle/STS-CardEditor/blob/master/src/main/java/pinacolada/skills/skills/base/moves/PMove_Exhaust.java
 
 # EditorCard
 
