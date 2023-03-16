@@ -49,4 +49,4 @@ _This section is currently incomplete._
 
 **NOTE:** This mechanic is only available for characters that support it.
 
-Affinities are card variables that are designed to work differently depending on the character being played. Implementing your character's custom card checks with Affinities means that their cards will still have "full" functionality when played with other characters that support Affinities.
+Affinities are card variables that are designed to work differently depending on the character being played. Implementing your character's custom card interactions with Affinities means that their cards will still have "full" functionality when played with other characters that support Affinities.
