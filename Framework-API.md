@@ -48,17 +48,17 @@ addUseMove(PCond.onExhaust(), PMove.draw(1));
 
 ## Structure of a PSkill
 
-PSkills contain many fields that allow one to customize them to their liking. The most important fields are listed below:
+PSkills contain many fields that allow one to customize them to their liking. Below is a listing of some important fields on this class:
 
-Name | Description
---- | ---
-amount | A numerical value used to determine the magnitude of the PSkill's effect
-childEffect | Another PSkill that is chained to this PSkill. It is normally executed after the parent PSkill is done executing
-data | Metadata on this PSkill, including its ID, class, and available fields
-extra | Another numerical value used to determine the magnitude of the PSkill's effect
-fields | Additional information that this PSkill uses to determine its effects. The exact contents are determined by its data field
-parent | Another PSkill that this PSkill is chained to (i.e. the reverse of childEffect)
-source | An entity that calls this PSkill. Among other things, this is used to determine base skill amounts and check for valid targets
+Name | Type | Description
+--- | --- | ---
+amount | int | A numerical value used to determine the magnitude of the PSkill's effect
+childEffect | PSkill<?> | Another PSkill that is chained to this PSkill. It is normally executed after the parent PSkill is done executing
+data | PSkillData<T> | Metadata on this PSkill, including its ID, class, and available fields
+extra | int | Another numerical value used to determine the magnitude of the PSkill's effect
+fields | T | Additional information that this PSkill uses to determine its effects. The exact contents are determined by its data field
+parent | PSkill<?> | Another PSkill that this PSkill is chained to (i.e. the reverse of childEffect)
+source | PointerProvider | An entity that calls this PSkill. Among other things, this is used to determine base skill amounts and check for valid targets
 
 PSkills can be broadly categorized into five main categories:
 
@@ -85,7 +85,16 @@ Name | Return Type | Description
 
 # PCLCard
 
-PCLCard is a subclass of AbstractCard extending EditorCard that has built-in integration with the Fabricate framework. Custom cards that are created through the in-game card editor or loaded through a CustomCardFileProvider are built using this card class.
+PCLCard is a subclass of AbstractCard extending EditorCard that has built-in integration with the Fabricate framework. Custom cards that are created through the in-game card editor or loaded through a CustomCardFileProvider are built using this card class. Below is a listing of some important fields on this class:
+
+Name | Type | Description
+--- | --- | ---
+auxiliaryData | PCLCardSaveData | Additional save data stored with this card, which may include modified stats and external information
+data | PCLCardData | Metadata about this card (e.g. base stats, rarity, type) that is shared amongst all copies of this card. All PCLCards are required to have this field
+skills | Skills | The skills object that determines this card's effects
+tooltips | ArrayList<EUITooltip> | A list of EUITooltips that are shown when hovering over this card
+
+**NOTE:** PCLCard renders its tips through EUI via its `tooltips` field instead of using the base game tips array. As such, the `tips` array will be empty.
 
 # EffekseerEFK
 
