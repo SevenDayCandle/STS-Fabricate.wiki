@@ -1,5 +1,14 @@
 _This page is currently incomplete._
 
+# PCLCustomCardSlot
+
+This class characterizes a custom card that has been loaded from a JSON file. If you have JSON files that you have created with Fabricate, you can load them in your mod as follows:
+
+```
+FileHandle folder = new FileHandle({Path to your file});
+PCLCustomCardSlot.loadFolder(folder);
+```
+
 # PSkills
 
 ## Introduction
@@ -16,9 +25,11 @@ PSkills are objects that encapsulate individual "effects" in Slay the Spire. Suc
 
 Any object (e.g. card, relic) that relies on PSkills to determine its effects needs to implement the PointerProvider interface. This interface allows skills to refer back to their owner to update their values, and also provides some convenient methods to manage an object's skills. All PointerProviders need to implement the following methods:
 
-- Skills getSkills(): The Skills object that contains all of the owner's PSkills
-- String getName(): A user-facing moniker for the object. This will usually correspond to the objects "name" field (e.g. name on AbstractCard)
-- String getID(): A system-facing identifier for the object. This will usually correspond to the objects "id" field (e.g. cardID on AbstractCard)
+Name | Return Type | Description
+--- | --- | ---
+`getSkills` | Skills | The Skills object that contains all of the owner's PSkills
+`getName` | String | A user-facing moniker for the object. This will usually correspond to the objects "name" field (e.g. name on AbstractCard)
+`getID` | String | A system-facing identifier for the object. This will usually correspond to the objects "id" field (e.g. cardID on AbstractCard)
 
 ## Adding PSkills to your Object
 
