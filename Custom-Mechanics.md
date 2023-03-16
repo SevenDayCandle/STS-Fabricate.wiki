@@ -50,3 +50,13 @@ _This section is currently incomplete._
 **NOTE:** This mechanic is only available for characters that support it.
 
 Affinities are card variables that are designed to work differently depending on the character being played. Implementing your character's custom card interactions with Affinities means that their cards will still have "full" functionality when played with other characters that support Affinities.
+
+
+# Augments
+
+_This section is currently incomplete._
+
+**NOTE:** This mechanic is only available for characters that support it.
+**NOTE 2:** The current implementation of Augments will be overhauled in the near future.
+
+Augments are item that can be slotted into cards to alter their stats and effects. These are stored in a separate menu accessed from a new top panel item visible on characters that support Augments. From this screen, you will be able to select Augments to slot into compatible cards. Augments can also be removed in the Single Card View popup screen for an individual card.
