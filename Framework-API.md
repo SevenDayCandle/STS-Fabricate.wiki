@@ -2,12 +2,15 @@ _This page is currently incomplete._
 
 # PCLCustomCardSlot
 
-This class characterizes a custom card that has been loaded from a JSON file. If you have JSON files that you have created with Fabricate, you can load them in your mod as follows:
+This class characterizes a custom card that has been loaded from a JSON file. If you have JSON files that you have created with Fabricate, you can have them loaded by Fabricate whenever it reloads its custom cards by subscribing a CustomCardFileProvider:
 
 ```
-FileHandle folder = new FileHandle({Path to your file});
-PCLCustomCardSlot.loadFolder(folder);
+CustomCardFileProvider provider = ...;
+PCLCustomCardSlot.subscribe(provider);
 ```
+
+Your provider must implement a method called `getCardFolder`, which returns a FileHandle that points to a folder that contains your custom cards.
+
 
 # PSkills
 
