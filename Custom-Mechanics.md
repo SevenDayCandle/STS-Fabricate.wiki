@@ -42,3 +42,11 @@ Semi-Limited | Can only be activated once per turn (identical to the Animator's 
 Spread | Copy a power from a target to another target
 Stabilize | Prevent a turn-based power from decreasing this turn
 Starter | Activates if the card is the first card played this turn (identical to the Animator's Starter)
+
+# Affinities
+
+_This section is currently incomplete._
+
+**NOTE:** This mechanic is only available for characters that support it.
+
+Affinities are card variables that are designed to work differently depending on the character being played. Implementing custom card checks with Affinities means that cards with Affinities will still be able to be used to their fullest when using them with another character.
