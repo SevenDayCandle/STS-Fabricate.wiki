@@ -9,6 +9,7 @@ Tags are card properties that determine what happens when that card is played or
 Tag | Description | Field | Expends?
 --- | --- | --- | ---
 Autoplay | This card automatically plays itself when drawn |  `AutoplayField.autoplay` (from StsLib) | No
+Bounce | Returns to your hand when played | `BounceField.value` | Yes
 Delayed | When your deck is shuffled (or at the start of battle), this card is put at the bottom |  `DelayedField.value` | Yes
 Ephemeral | Once drawn, Purges at the end of turn or when played. Cannot be played multiple times by card effects | `EphemeralField.value` | No
 Ethereal | Identical to base game Ethereal | `isEthereal` | No
@@ -19,7 +20,6 @@ Grave | Start each combat with this card in your discard pile | `GraveField.grav
 Haste | When drawn, draw a card | `HasteField.value` | Yes
 Innate | When your deck is shuffled (or at the start of battle), this card is put at the top. When this tag is set to 1, behaves identically to the base game Innate | `InnateField.value` | Yes
 Loyal | If the card would go to your discard pile, move it to your draw pile instead | `LoyalField.value` | Yes
-Persist | Only discards after a certain number of uses each turn | `PersistFields.setBaseValue` method | No
 Purge | Once expended, this card is removed until end of combat | `PurgeField.value` | Yes
 Recast | At the start of your next turn, play an Ephemeral copy of this card that does not Recast | `RecastField.value` | Yes
 Retain | Not discarded at the end of your turn | `RetainField.value` | Yes
