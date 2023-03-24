@@ -110,11 +110,12 @@ Once you have created your power, click on one of the "Add to Effect" buttons to
 
 # Using Custom Cards in Runs
 
-There are four main ways to access custom cards in your runs:
+There are several ways to access custom cards in your runs:
 1. The custom run menu has a checkbox called "Custom Cards" that lets you use all custom cards created for your selected character for that run.
 2. The "Enable Custom Cards in Normal Runs" option in the Mod Settings menu lets you use all custom cards created for the current character in your runs.
-3. Use the "obtaincustom" Basemod console command.
-4. If you have ImGUI enabled, select your custom card in its card spawning panel.
+3. If you have the "Enable Debug Functionality" option in EUI enabled, you can right-click cards on its card pool screen to add them to your hand or deck.
+4. Use the "obtaincustom" or "obtaindeckcustom" Basemod console command.
+5. If you have ImGUI enabled, select your custom card in its card spawning panel.
 
 # Exporting Custom Cards
 
