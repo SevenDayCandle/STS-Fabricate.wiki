@@ -1,5 +1,12 @@
 _This page is currently incomplete._
 
+# Using Fabricate as an API
+
+If your mod is *not* dependent on Fabricate to run, any calls to the API should always be encapsulated with the following condition, which will ensure that the code is only run when Fabricate is loaded:
+`Loader.isModLoaded("pinacolada-fabricate")`
+
+If your mod *requires* Fabricate to run (i.e. all its cards are made with its framework), you should add "pinacolada-fabricate" as a hard dependency to the dependencies field in your ModTheSpire.json file.
+
 # Annotations
 
 Fabricate introduces several new annotations to quickly register components with the game within a single class file:
