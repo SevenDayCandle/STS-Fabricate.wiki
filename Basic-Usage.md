@@ -51,6 +51,9 @@ Note that if you save an image, it will only get written to disk if you save the
 
 ### Primary Info Editor
 
+![image](https://github.com/SevenDayCandle/STS-CardEditor/assets/85974823/0ee4c4bc-531a-4d62-bd6a-a11db41abc8f)
+
+
 The Primary Info page lists basic properties of the card such as its Rarity and Type. Hovering over the dropdowns will provide you on more details about what they do.
 
  * **_ID Suffix_**: This is used to construct the card's ID, which is in turn used to reference instances of this card in the console (i.e. through the obtaincustom command) as well as the file name it is given when saving the card. Card IDs are generated with the following format: `PCLC_{name_of_card_color}_{id_suffix}`. An ID suffix is automatically generated for you by default when creating a card. You may click this field to edit it, but two cards under the same color CANNOT have the same ID suffix. 
