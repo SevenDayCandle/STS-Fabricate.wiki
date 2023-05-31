@@ -70,7 +70,16 @@ The Primary Info page lists basic properties of the card such as its Rarity and 
 
 ![image](https://github.com/SevenDayCandle/STS-CardEditor/assets/85974823/34a19ae4-a4d4-4f77-9322-8469a393366d)
 
-Card effects are created by chaining together effect nodes. New nodes can be added as children to existing nodes by dragging items from the top bar onto them (label A). You may also rearrange existing nodes by clicking on them and dragging them onto another node (label B). Clicking on a node without dragging it will open up a details page that lets you edit individual properties of the node. The following types of effects are available:
+Card effects are created by chaining together effect nodes. 
+
+
+Label | Description
+--- | ---
+A | New nodes can be added as children to existing nodes by dragging items from the top bar onto them
+B | Rearrange existing nodes by clicking on them and dragging them onto another node. Clicking on a node without dragging it will open up a details page that lets you edit individual properties of the node
+C | Clicking on the root node will allow you to change it into a *Main Condition* node, which determines how the effects underneath act when played, as well as what effects are available
+
+The following types of effects are available:
 
  * **_Effect_**: The meat of what the effect actually does (e.g. draw cards, grant powers).
  * **_Multi Effect_**: A composite effect whose sub-effects may be executed all at once or selected by the user. Modifiers and conditions above this effect will affect all of its sub-effects.
@@ -79,8 +88,6 @@ Card effects are created by chaining together effect nodes. New nodes can be add
  * **_Multi Condition_**: A composite condition that passes if any one of its sub-conditions passes (i.e. an "or" condition)
  * **_Branch Condition_**: A composite effect that executes one of its sub-effects depending on the output of its child condition (e.g. if you drew a card this turn, gain 1 Strength, otherwise, gain 1 Dexterity)
  * **_Turn Delay_**: The effect will be executed after the specified number of turns
-
-Clicking on the root node (label C) will allow you to change it into a *Main Condition* node, which determines how the effects underneath act when played, as well as what effects are available.
 
 ### Damage/Block Editor
 
