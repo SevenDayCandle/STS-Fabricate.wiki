@@ -80,17 +80,14 @@ Card effects are created by chaining together effect nodes. New nodes can be add
  * **_Branch Condition_**: A composite effect that executes one of its sub-effects depending on the output of its child condition (e.g. if you drew a card this turn, gain 1 Strength, otherwise, gain 1 Dexterity)
  * **_Turn Delay_**: The effect will be executed after the specified number of turns
 
+Clicking on the root node will allow you to change it into a *Main Condition* node, which determines how the effects underneath act when played, as well as what effects are available.
+
 ### Damage/Block Editor
 
-![image](https://user-images.githubusercontent.com/85974823/225140266-4d47155e-5357-4120-aa19-e605a0527827.png)
-
-Check the "Enable" checkbox to allow this card to deal damage or give Block. This damage/Block scales off of Strength/Dexterity, respectively. Targeting for damage effects is identical to the card's targeting, while Block effects always target yourself.
-
-You can also chain Conditions, Modifiers, and Sub-Effects to the damage and Block effects, although the available options to choose from are much more limited.
-
-Damage effects have two additional fields:
- * **_Attack Type_**: These affect an Attack's damage calculations as well as its interaction with powers on the target.
- * **_Attack VFX_**: The visual effect that plays on the target when this card is played.
+These editors allow you to define damage effects scaling off of a card's damage stat or block effects scaling off of a card's block stat respectively. These are identical to the effect editors but come with a few differences:
+ * Clicking on the root note will provide you with a node that defines the card's damage move or block move
+ * Certain conditions and modifiers are unavailable
+ * Only effects that modify card damage/block output are available
 
 ### Power Editor
 
