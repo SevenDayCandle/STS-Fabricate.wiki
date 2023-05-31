@@ -23,22 +23,21 @@ You may also right-click a card you have already created for additional options:
 
 ## Editing a Card
 
-### Primary Info
+### Common Actions
 
-![image](https://user-images.githubusercontent.com/85974823/225133466-feb523d0-c1ad-4423-b194-d908b275d1bc.png)
+![image](https://github.com/SevenDayCandle/STS-CardEditor/assets/85974823/45f64475-d051-45ae-9f85-e68baabf3889)
 
-When you select a card for editing, you will be taken to its Primary Info page, which lists basic properties of the card such as its Rarity and Type. Hovering over the dropdowns will provide you on more details about what they do. There are a couple of widgets on this page that are of particular importance:
+
+Selecting a card to edit will open up another screen comprised of several pages as well as buttons for performing various actions on the card.
 
 Label | Description
 --- | ---
-A | The ID suffix of the card is used to construct its card ID. This ID is used to reference instances of this card in the console (i.e. through the obtaincustom command) as well as the file name it is given when saving the card. Card IDs are generated with the following format: `PCLC_{name_of_card_color}_{id_suffix}`. An ID suffix is automatically generated for you by default when creating a card. You may click this field to edit it, but two cards under the same color CANNOT have the same ID suffix. 
-B | The name of the card as it will appear to the player. Use the Language dropdown to adjust the card's name for different languages. Languages that do not have a name will default to the English name.
-C | This lets you manage alternate upgrade paths for your card. All upgrade paths share the same Primary Info, but their attributes and effects can differ.
-D | This lets you load a card image to use for your card. See the Image Editor section below for more details.
-E | This undoes the last change you made to your card
-F | This saves all changes made to your card
-G | This discards all changes made to your card
-H | This bar lets you access individual pages to further customize your card's effects.
+A | This lets you manage alternate upgrade paths for your card. All upgrade paths share the same Primary Info, but their attributes and effects can differ.
+B | This lets you load a card image to use for your card. See the Image Editor section below for more details.
+C | This reverts the last change you made to your card
+D | This saves all changes made to your card
+E | This discards all changes made to your card
+F | This bar lets you access individual pages to further customize your card's effects.
 
 ### Image Editor
 
@@ -49,6 +48,13 @@ This editor allows you to load an image from an existing card, a file on your co
 After loading a card, you can use the scrollbar to zoom in or out to adjust the portion of the image that will be used for the card.
 
 Note that if you save an image, it will only get written to disk if you save the card as well.
+
+### Primary Info Editor
+
+The Primary Info page lists basic properties of the card such as its Rarity and Type. Hovering over the dropdowns will provide you on more details about what they do.
+
+ * **_ID Suffix_**: This is used to construct the card's ID, which is in turn used to reference instances of this card in the console (i.e. through the obtaincustom command) as well as the file name it is given when saving the card. Card IDs are generated with the following format: `PCLC_{name_of_card_color}_{id_suffix}`. An ID suffix is automatically generated for you by default when creating a card. You may click this field to edit it, but two cards under the same color CANNOT have the same ID suffix. 
+ * **_Name_**: The name of the card as it will appear to the player. Use the Language dropdown to adjust the card's name for different languages. Languages that do not have a name will default to the English name.
 
 ### Attributes Editor
 
