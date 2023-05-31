@@ -68,21 +68,17 @@ The Primary Info page lists basic properties of the card such as its Rarity and 
 
 ### Effect Editor
 
-![image](https://user-images.githubusercontent.com/85974823/225140486-8e198e25-1527-49e9-b281-609fc92c54eb.png)
+![image](https://github.com/SevenDayCandle/STS-CardEditor/assets/85974823/c34bcd87-416e-4a8c-b37b-d44199a92305)
 
-Each custom card can have up to two effects. Every effect consists of a combination of Sub-Effect, Modifiers, Conditions, and a Main Condition.
+Card effects are created by chaining together effect nodes. New nodes can be added as children to existing nodes by dragging items from the top bar onto them. You may also rearrange existing nodes by clicking on them and dragging them onto another node. Clicking on a node without dragging it will open up a details page that lets you edit individual properties of the node. The following types of effects are available:
 
- * **_Sub-Effect_**: The meat of what the effect actually does (e.g. draw cards, grant powers).
+ * **_Effect_**: The meat of what the effect actually does (e.g. draw cards, grant powers).
+ * **_Multi Effect_**: A composite effect whose sub-effects may be executed all at once or selected by the user. Modifiers and conditions above this effect will affect all of its sub-effects.
  * **_Modifier_**: Modifies the output of the effect based on some parameter (e.g. number of cards in hand)
  * **_Condition_**: Determines when the effect can activate (e.g. if played when you have an Attack in hand, or when drawn)
- * **_Main Condition_**: A special type of condition whose activation limits apply to all copies of the card
-
-There are a few other fields available on this page to further customize the way the entire effect works:
-
- * **_Choices_**: If an effect consists of multiple Sub-Effects, this determine how many of them the player is allowed to activate. When set to 0, all Sub-Effects activate.
- * **_If/Else_**: If an effect consists of multiple Sub-Effects, the first Sub-Effect will be used if all the Conditions are met. Otherwise, the second Sub_effect will be used.
- * **_Or_**: By default, if an effect consists of multiple Conditions, all of them must pass for the effect to activate. This option makes it so that only one of them must pass for the effect to activate.
- * **_Turn Delay_**: The effect will be executed after the specified number of turns (at the start of your turn).
+ * **_Multi Condition_**: A composite condition that passes if any one of its sub-conditions passes (i.e. an "or" condition)
+ * **_Branch Condition_**: A composite effect that executes one of its sub-effects depending on the output of its child condition (e.g. if you drew a card this turn, gain 1 Strength, otherwise, gain 1 Dexterity)
+ * **_Turn Delay_**: The effect will be executed after the specified number of turns
 
 ### Damage/Block Editor
 
