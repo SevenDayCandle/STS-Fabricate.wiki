@@ -89,6 +89,10 @@ The following types of effects are available:
  * **_Branch Condition_**: A composite effect that executes one of its sub-effects depending on the output of its child condition (e.g. if you drew a card this turn, gain 1 Strength, otherwise, gain 1 Dexterity)
  * **_Turn Delay_**: The effect will be executed after the specified number of turns
 
+The following types of *Main Conditions* are available:
+ * **_Limited_**: Can only activate once per battle, across all card copies
+ * **_Semi-Limited_**: Can only activate once per turn, across all card copies
+
 ### Damage/Block Editor
 
 These editors allow you to define damage effects scaling off of a card's damage stat or block effects scaling off of a card's block stat respectively. These are identical to the effect editors but come with a few differences:
@@ -98,24 +102,27 @@ These editors allow you to define damage effects scaling off of a card's damage 
 
 ### Power Editor
 
-![image](https://user-images.githubusercontent.com/85974823/225140773-0a6732ad-4bc2-48c7-8f48-c1290966b7d8.png)
+![image](https://github.com/SevenDayCandle/STS-CardEditor/assets/85974823/762b3c58-4234-41eb-a415-bbb2f0208e89)
 
-The Power Editor allows you to define a custom Power that can be applied with the card's effects. Each custom card can have up to two powers.
+The Power Editor allows you to define a custom Power that can be applied with the card's effects. The way the Power behaves when applied to the player is determined by its Main Condition
 
-Like effects, powers consist of Sub-Effect, Modifiers, and Conditions, although they cannot have a Main Condition. Instead, they have an additional required field called a Trigger, which determines how the Power is activated. There are two types of Triggers:
-
+The following types of *Main Conditions* are available:
  * **_Interactable_**: Click on the power to activate the effect once per turn, provided that the conditions are met (e.g. paying Energy)
+ * **_Passive_**: This power applies passive modifications to cards, such as modifying their damage, when their condition is met
  * **_When_**: The power will trigger whenever a specified condition is met (e.g. whenever you Exhaust a card)
 
-There are a few other fields available on this page to further customize the way the entire effect works:
- * **_Uses_**: The number of times this power can activate. If it is at -1, then it can be activated any number of times.
- * **_Choices_**: Identical to effects
- * **_If/Else_**: Identical to effects
- * **_Or_**: Identical to effects
+When selecting effects through nodes, some effects may be greyed out. This means that they will have no effect under the current Main Condition.
 
-Once you have created your power, click on one of the "Add to Effect" buttons to add a special Sub-Effect to the corresponding effect that applies this power. You will then be able to choose which targets the effect will apply the power to, as well as how many turns it will last.
+Once you have created your power, click  the "Add to Effect" buttons to add a special Effect node that applies this power to one of your effect pages. You can edit this node to choose which targets the effect will apply the power to, as well as how many turns it will last.
 
 ![image](https://user-images.githubusercontent.com/85974823/225404624-9306f1f8-8ed0-4ccc-b412-bf0f3bf8e904.png)
+
+# Using the Relic Creator
+
+![image](https://github.com/SevenDayCandle/STS-CardEditor/assets/85974823/c4a70a58-d2a5-4457-bb51-7dd11bbd83d1)
+
+
+W.I.P.
 
 # Using Custom Cards in Runs
 
