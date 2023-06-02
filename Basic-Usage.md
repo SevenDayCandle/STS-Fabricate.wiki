@@ -133,8 +133,8 @@ There are several ways to access custom cards in your runs:
 4. Use the "obtaincustom" or "obtaindeckcustom" Basemod console command.
 5. If you have ImGUI enabled, select your custom card in its card spawning panel.
 
-# Exporting Custom Cards
+# Exporting Custom Items
 
-When you save a custom card, its data will be placed in a subdirectory in your game folder called `custom`. There will be two files corresponding to your card whose name is equivalent to that card's ID: a JSON file containing the actual card data, and a PNG file containing the card's image.
+Saved custom items are located in a subdirectory in your game folder called `custom`. This folder is split into further subfolders named after the types of items they hold (e.g. 'cards', 'relics'). In each folder, there will be two files corresponding to your item whose name is equivalent to that item 's ID: a JSON file containing the actual data, and a PNG file containing the item 's image.
 
-All JSON files in this directory are read when the game is first loaded, when clicking on the "Reload Cards" button on the custom card selection screen, or when the reloadcustoms Basemod console command is used. If the latter two options are used, cards that are no longer backed by a JSON file will be deleted. Cards do not need to have a PNG image to be loaded; they will be given a placeholder image in this instance.
+All JSON files in this directory are read when the game is first loaded, when clicking on the "Reload Items" button on the custom card/relic selection screen, or when the reloadcustoms Basemod console command is used. If the latter two options are used, items that are no longer backed by a JSON file will be deleted. Items do not need to have a PNG image to be loaded; they will be given a placeholder image in this instance.
