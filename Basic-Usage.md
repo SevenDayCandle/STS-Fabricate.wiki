@@ -135,6 +135,9 @@ There are several ways to access custom cards in your runs:
 
 # Exporting Custom Items
 
-Saved custom items are located in a subdirectory in your game folder called `custom`. This folder is split into further subfolders named after the types of items they hold (e.g. 'cards', 'relics'). In each folder, there will be two files corresponding to your item whose name is equivalent to that item 's ID: a JSON file containing the actual data, and a PNG file containing the item 's image.
+Saved custom items are located in a subdirectory in your game folder called `custom`. This folder is split into further subfolders named after the types of items they hold. In each folder, there will be two files corresponding to your item whose name is equivalent to that item 's ID: a JSON file containing the actual data, and a PNG file containing the item 's image.
+- {path to your STS installation}/custom/cards: Contains custom cards
+- {path to your STS installation}/custom/potions: Contains custom potions
+- {path to your STS installation}/custom/relics: Contains custom relics
 
 All JSON files in this directory are read when the game is first loaded, when clicking on the "Reload Items" button on the custom card/relic selection screen, or when the reloadcustoms Basemod console command is used. If the latter two options are used, items that are no longer backed by a JSON file will be deleted. Items do not need to have a PNG image to be loaded; they will be given a placeholder image in this instance.
