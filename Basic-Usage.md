@@ -83,11 +83,11 @@ The following types of effects are available:
 
  * **_Effect_**: The meat of what the effect actually does (e.g. draw cards, grant powers).
  * **_Multi Effect_**: A composite effect whose sub-effects may be executed all at once or selected by the user. Modifiers and conditions above this effect will affect all of its sub-effects.
- * **_Modifier_**: Modifies the output of the effect based on some parameter (e.g. number of cards in hand)
+ * **_Modifier_**: Modifies the amounts of the node below it based on some parameter (e.g. number of cards in hand)
  * **_Condition_**: Determines when the effect can activate (e.g. if played when you have an Attack in hand, or when drawn)
  * **_Multi Condition_**: A composite condition that passes if any one of its sub-conditions passes (i.e. an "or" condition)
  * **_Branch Condition_**: A composite effect that executes one of its sub-effects depending on the output of its child condition (e.g. if you drew a card this turn, gain 1 Strength, otherwise, gain 1 Dexterity)
- * **_Turn Delay_**: The effect will be executed after the specified number of turns
+ * **_Turn Delay_**: The effect will be executed after the specified number of turns. **NOTE:** Turn Delay nodes are not affected by Modifiers (those nodes will affect this node's child instead)
 
 The following types of *Main Conditions* are available:
  * **_Limited_**: Can only activate once per battle, across all card copies
