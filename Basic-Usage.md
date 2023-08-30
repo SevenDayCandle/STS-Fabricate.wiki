@@ -83,6 +83,7 @@ The following types of effects are available:
 
  * **_Effect_**: The meat of what the effect actually does (e.g. draw cards, grant powers).
  * **_Multi Effect_**: A composite effect whose sub-effects may be executed all at once or selected by the user. Modifiers and conditions above this effect will affect all of its sub-effects.
+ * **_Trait_**: Modifies a value on the source object (e.g. damage value on a card). This can also be used in powers to provide passive bonuses to the player.
  * **_Modifier_**: Modifies the amounts of the node below it based on some parameter (e.g. number of cards in hand)
  * **_Condition_**: Determines when the effect can activate (e.g. if played when you have an Attack in hand, or when drawn)
  * **_Multi Condition_**: A composite condition that passes if any one of its sub-conditions passes (i.e. an "or" condition)
