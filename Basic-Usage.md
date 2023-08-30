@@ -105,7 +105,7 @@ These editors allow you to define damage effects scaling off of a card's damage 
 
 ### Power Editor
 
-![image](https://github.com/SevenDayCandle/STS-CardEditor/assets/85974823/762b3c58-4234-41eb-a415-bbb2f0208e89)
+![image](https://github.com/SevenDayCandle/STS-Fabricate/assets/85974823/61ccb6ff-0102-4459-8378-e7f689277b71)
 
 The Power Editor allows you to define a custom Power that can be applied with the card's effects. The way the Power behaves when applied to the player is determined by its Main Condition
 
