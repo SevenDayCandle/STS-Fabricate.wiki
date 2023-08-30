@@ -118,7 +118,7 @@ When selecting effects through nodes, some effects may be greyed out. This means
 
 Once you have created your power, click  the "Add to Effect" buttons to add a special Effect node that applies this power to one of your effect pages. You can edit this node to choose which targets the effect will apply the power to, as well as how many turns it will last.
 
-![image](https://user-images.githubusercontent.com/85974823/225404624-9306f1f8-8ed0-4ccc-b412-bf0f3bf8e904.png)
+![image](https://github.com/SevenDayCandle/STS-Fabricate/assets/85974823/d35de795-a01f-4faf-a22e-15c4a51814d4)
 
 # Using the Relic Creator
 
