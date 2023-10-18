@@ -148,10 +148,10 @@ All JSON files in this directory are read when the game is first loaded, when cl
 # Uploading to Steam
 
 There are two ways to share your custom items on Steam:
-- Bundling them into a traditional JAR file that registers items with Fabricate and uploading that to the Steam workshop (recommended)
+- Bundling them into a traditional JAR file that registers items with Fabricate and uploading that to the Steam workshop (Recommended method)
 - Uploading a loose folder containing your Fabricate items to the Steam workshop
 
-## Method 1: Bundling
+## Method 1: Traditional Mod
 
 This is the recommended method for sharing custom cards through the Workshop, as it will ensure that your bundle will contain the intended experience as it receives updates, and it also allows for the player to toggle the bundle on or off without having to unsubscribe from the mod.
 
