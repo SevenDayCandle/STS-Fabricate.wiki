@@ -144,3 +144,35 @@ Saved custom items are located in a subdirectory in your game folder called `cus
 - {path to your STS installation}/custom/relics: Contains custom relics
 
 All JSON files in this directory are read when the game is first loaded, when clicking on the "Reload Items" button on the custom card/relic selection screen, or when the reloadcustoms Basemod console command is used. If the latter two options are used, items that are no longer backed by a JSON file will be deleted. Items do not need to have a PNG image to be loaded; they will be given a placeholder image in this instance.
+
+# Uploading to Steam
+
+There are two ways to share your custom items on Steam:
+- Bundling them into a traditional JAR file that registers items with Fabricate and uploading that to the Steam workshop (recommended)
+- Uploading a loose folder containing your Fabricate items to the Steam workshop
+
+## Method 1: Bundling
+
+This is the recommended method for sharing custom cards through the Workshop, as it will ensure that your bundle will contain the intended experience as it receives updates, and it also allows for the player to toggle the bundle on or off without having to unsubscribe from the mod.
+
+To incorporate your custom items into a traditional mod, create a folder in your project's resources directory that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
+
+Call | Description
+--- | ---
+PCLCustomCardSlot.addProvier | For custom cards
+PCLCustomRelicSlot.addProvier | For custom relics
+PCLCustomPotionSlot.addProvier | For custom potions
+PCLCustomBlightSlot.addProvier | For custom blights
+PCLCustomPowerSlot.addProvier | For custom powers
+
+All five methods take in a singular CustomFileProvider object, which must provide a FileHandle to said directory through its getFolder() method. These methods need to be called before BaseMod's PostInitializeSubscriber hooks are called, as the custom items will be loaded in Fabricate's PostInitializeSubscriber hook.
+
+## Method 2: Loose Folder
+
+This method does not require any code, but your mod will not be visible in the MTS launcher, users will be able to move and edit the files that you share, and updates to your mod may cause duplicated items if the original files were renamed or moved.
+
+You may also upload a loose folder containing your Fabricate items directly as a workshop item. To do this, follow these steps:
+1. Make a copy of Slay The Spire's default mod upload template
+2. In the content folder, create a folder called "custom". The folder MUST have this exact name, or the items within will not get loaded
+3. Add the content folders from the "custom" folder in your base game directory that you wish to share into the new "custom" folder. Be sure to preserve the exact folder structure of the original "custom" folder, or the items within will not get loaded
+4. Upload the resulting mod as you would any other Slay the Spire mod
