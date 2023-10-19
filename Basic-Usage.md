@@ -176,10 +176,14 @@ All five methods take in a singular CustomFileProvider object, which must provid
 
 ## Method 2: Loose Folder
 
-This method does not require any code, but your mod will not be visible in the MTS launcher, users will be able to move and edit the files that you share, and updates to your mod may cause duplicated items if the original files were renamed or moved.
+This method does not require any code, but your mod will not be visible in the MTS launcher. Items uploaded through this method will get automatically picked up by Fabricate when the game launches.
 
 To do this, follow these steps:
 1. Make a copy of Slay The Spire's default mod upload template
 2. In the content folder, create a folder called "custom". The folder MUST have this exact name, or the items within will not get loaded
 3. Add the content folders from the "custom" folder in your base game directory that you wish to share into the new "custom" folder. Be sure to preserve the exact folder structure of the original "custom" folder, or the items within will not get loaded
 4. Upload the resulting mod as you would any other Slay the Spire mod
+
+Fabricate items uploaded in this fashion will remain available unless the Workshop item is unsubscribed from, the files in the workshop folder get moved, or files are deleted through Fabricate (such files are treated as any other Fabricate item, and as such can freely be editing, copied, or deleted in-game). Updates to your workshop item will replace or update any items currently in the targeted workshop folder.
+
+If you go with this method, it is highly recommended to mention the content in this section in your mod's front page to avoid confusion on the user end.
