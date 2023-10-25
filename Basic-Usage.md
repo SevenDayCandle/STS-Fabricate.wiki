@@ -164,7 +164,7 @@ This is the recommended method for sharing custom cards through the Workshop, as
 
 First off, you'll need to set up a Java project for your mod. If you don't know how to do this, I recommend starting off with a template such as https://github.com/Alchyr/BasicMod or https://github.com/DarkVexon/ProTemplate.
 
-To incorporate your custom items into a traditional mod, create a folder in your project's resources directory that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
+To incorporate your custom items into a traditional mod, create a folder in your project's resources directory (usually located in src/main/resources subfolder) that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
 
 Call | Description
 --- | ---
