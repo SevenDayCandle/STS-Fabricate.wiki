@@ -184,7 +184,7 @@ To do this, follow these steps:
 1. Make a copy of Slay The Spire's default mod upload template (located in the base game's folder)
 2. In the content folder, create a folder called "custom". The folder MUST have this exact name, or the items within will not get loaded
 3. Add the content folders from the "custom" folder in your base game directory that you wish to share into the new "custom" folder. Be sure to preserve the exact folder structure of the original "custom" folder, or the items within will not get loaded
-4. Upload the resulting mod by executing a command prompt based out of the base game's folder. This will look something like this on Windows
+4. Upload the resulting mod by executing a command prompt based out of the base game's folder to execute the "mod-uploader.jar" file in that folder. This will look something like this on Windows.
 ```
 java.exe -jar mod-uploader.jar upload -w {FOLDER_WITH_YOUR_CONTENT}
 ```
