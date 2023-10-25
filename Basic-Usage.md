@@ -162,7 +162,7 @@ There are two ways to share your custom items on Steam:
 
 This is the recommended method for sharing custom cards through the Workshop, as it will ensure that your bundle will contain the intended experience as it receives updates, and it also allows for the player to toggle the bundle on or off without having to unsubscribe from the mod.
 
-First off, you'll need to set up a Java project for your mod. If you don't know how to do this, I recommend starting off with a template such as https://github.com/Alchyr/BasicMod or https://github.com/DarkVexon/ProTemplate.
+First off, you'll need to set up a Java project for your mod. If you are new to STS modding, I recommend starting off with https://github.com/Alchyr/BasicMod (https://github.com/DarkVexon/ProTemplate is another option for experienced modders). You will also need to be familiar with Java.
 
 To incorporate your custom items into a traditional mod, create a folder in your project's resources directory (usually located in src/main/resources subfolder) that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
 
@@ -178,13 +178,16 @@ All five methods take in a singular CustomFileProvider object, which must provid
 
 ## Method 2: Loose Folder
 
-This method does not require any code, but your mod will not be visible in the MTS launcher. Items uploaded through this method will get automatically picked up by Fabricate when the game launches.
+This method does not require any code or Java experience, but your mod will not be visible in the MTS launcher. Items uploaded through this method will get automatically picked up by Fabricate when the game launches.
 
 To do this, follow these steps:
-1. Make a copy of Slay The Spire's default mod upload template
+1. Make a copy of Slay The Spire's default mod upload template (located in the base game's folder)
 2. In the content folder, create a folder called "custom". The folder MUST have this exact name, or the items within will not get loaded
 3. Add the content folders from the "custom" folder in your base game directory that you wish to share into the new "custom" folder. Be sure to preserve the exact folder structure of the original "custom" folder, or the items within will not get loaded
-4. Upload the resulting mod as you would any other Slay the Spire mod
+4. Upload the resulting mod by executing a command prompt based out of the base game's folder. This will look something like this on Windows
+```
+java.exe -jar mod-uploader.jar upload -w {FOLDER_WITH_YOUR_CONTENT}
+```
 
 Fabricate items uploaded in this fashion will remain available unless the Workshop item is unsubscribed from, the files in the workshop folder get moved, or files are deleted through Fabricate (such files are treated as any other Fabricate item, and as such can freely be editing, copied, or deleted in-game). Updates to your workshop item will replace or update any items currently in the targeted workshop folder.
 
