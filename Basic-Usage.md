@@ -168,11 +168,11 @@ To incorporate your custom items into a traditional mod, create a folder in your
 
 Call | Description
 --- | ---
-PCLCustomCardSlot.addProvier | For custom cards
-PCLCustomRelicSlot.addProvier | For custom relics
-PCLCustomPotionSlot.addProvier | For custom potions
-PCLCustomBlightSlot.addProvier | For custom blights
-PCLCustomPowerSlot.addProvier | For custom powers
+PCLCustomCardSlot.addProvider | For custom cards
+PCLCustomRelicSlot.addProvider | For custom relics
+PCLCustomPotionSlot.addProvider | For custom potions
+PCLCustomBlightSlot.addProvider | For custom blights
+PCLCustomPowerSlot.addProvider | For custom powers
 
 All five methods take in a singular CustomFileProvider object, which must provide a FileHandle to said directory through its getFolder() method. These methods need to be called before BaseMod's PostInitializeSubscriber hooks are called, as the custom items will be loaded in Fabricate's PostInitializeSubscriber hook.
 
