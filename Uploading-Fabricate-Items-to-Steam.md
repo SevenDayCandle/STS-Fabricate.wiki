@@ -27,6 +27,15 @@ path | String | The path to the folder (relative to your mod's resources folder)
 
 These methods MUST be called before BaseMod's PostInitializeSubscriber hooks are called, as the custom items will be loaded in Fabricate's PostInitializeSubscriber hook. A good place to make this call is at the place where you add your subscribers to BaseMod. In the BasicMod template, this is done in the constructor in BasicMod.java.
 
+Below is an example of what this would look like in a BasicMod template:
+```
+    public BasicMod() {
+        BaseMod.subscribe(this);
+        logger.info(modID + " subscribed to BaseMod.");
+        PCLCustomCardSlot.addProvider(modID, "basicmod/custom/cards"); // This line was added
+    }
+```
+
 ## Method 2: Loose Folder
 
 This method does not require any code or Java experience, but your mod will not be visible in the MTS launcher. Items uploaded through this method will get automatically picked up by Fabricate when the game launches.
