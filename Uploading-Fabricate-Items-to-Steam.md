@@ -27,7 +27,7 @@ path | String | The path to the folder (relative to your mod's resources folder)
 
 These methods MUST be called before BaseMod's PostInitializeSubscriber hooks are called, as the custom items will be loaded in Fabricate's PostInitializeSubscriber hook. A good place to make this call is at the place where you add your subscribers to BaseMod. In the BasicMod template, this is done in the constructor in BasicMod.java.
 
-Below is an example of what this would look like in a BasicMod template:
+Below is an example of what this would look like in BasicMod.java from a BasicMod template, assuming that your custom cards are located in the "basicmod/custom/cards" in your resources folder:
 ```
     public BasicMod() {
         BaseMod.subscribe(this);
