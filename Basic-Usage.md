@@ -135,19 +135,3 @@ There are several ways to access custom cards in your runs:
 3. If you have the "Enable Debug Functionality" option in EUI enabled, you can right-click cards on its card pool screen to add them to your hand or deck.
 4. Use the "obtaincustom" or "obtaindeckcustom" Basemod console command.
 5. If you have ImGUI enabled, select your custom card in its card spawning panel.
-
-# Exporting Custom Items
-
-Saved custom items are located in a subdirectory in your game folder called `custom`. This folder is split into further subfolders named after the types of items they hold. In each folder, there will be two files corresponding to your item whose name is equivalent to that item 's ID: a JSON file containing the actual data, and a PNG file containing the item 's image.
-- {path to your STS installation}/custom/blights: Contains custom blights
-- {path to your STS installation}/custom/cards: Contains custom cards
-- {path to your STS installation}/custom/potions: Contains custom potions
-- {path to your STS installation}/custom/powers: Contains custom powers
-- {path to your STS installation}/custom/relics: Contains custom relics
-
-There are additional subfolders in this folder that contain auxiliary information used by the items listed above
-- {path to your STS installation}/custom/flag: Contains custom flags used by custom cards
-- {path to your STS installation}/custom/loadout: Contains custom sets used by custom cards
-- {path to your STS installation}/custom/preset: Contains starting loadout configurations used by characters that support them (e.g. The ___)
-
-All JSON files in this directory are read when the game is first loaded, when clicking on the "Reload Items" button on the custom card/relic selection screen, or when the reloadcustoms Basemod console command is used. If the latter two options are used, items that are no longer backed by a JSON file will be deleted. Items do not need to have a PNG image to be loaded; they will be given a placeholder image in this instance.
