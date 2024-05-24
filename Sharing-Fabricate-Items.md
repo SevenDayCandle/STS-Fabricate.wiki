@@ -22,7 +22,7 @@ There are two ways to share your custom items on Steam:
 - Bundling them into a traditional JAR file that registers items with Fabricate and uploading that to the Steam workshop (Recommended method)
 - Uploading a loose folder containing your Fabricate items to the Steam workshop
 
-## Method 1: Traditional Mod
+## Method 1: Traditional Mod (Recommended)
 
 This is the recommended method for sharing custom cards through the Workshop, as it will ensure that your bundle will contain the intended experience as it receives updates, and it also allows for the player to toggle the bundle on or off without having to unsubscribe from the mod.
 
@@ -75,7 +75,7 @@ Below is an example of what this would look like in BasicMod.java from a BasicMo
     }
 ```
 
-## Method 2: Loose Folder
+## Method 2: Loose Folder (Not Recommended)
 
 This method does not require any code or Java experience, but your mod will not be visible in the MTS launcher. Items uploaded through this method will get automatically picked up by Fabricate when the game launches.
 
