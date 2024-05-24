@@ -28,6 +28,25 @@ This is the recommended method for sharing custom cards through the Workshop, as
 
 First off, you'll need to set up a Java project for your mod. If you are new to STS modding, I recommend starting off with https://github.com/Alchyr/BasicMod (https://github.com/DarkVexon/ProTemplate is another option for experienced modders). You will also need to be familiar with Java.
 
+Secondly, you will need to add EUI and Fabricate as dependencies to your project's pom.xml file. Assuming that you are subscribed to EUI and Fabricate on Steam, this can be done by adding the following to the "dependencies" section of your pom.xml file:
+
+```
+        <dependency>
+            <groupId>extendedui</groupId>
+            <artifactId>extendedui</artifactId>
+            <version>v1.0.0</version>
+            <scope>system</scope>
+            <systemPath>${Steam.path}/workshop/content/646570/2788071529/ExtendedUI.jar</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>pinacolada</groupId>
+            <artifactId>pinacolada</artifactId>
+            <version>v1.0.0</version>
+            <scope>system</scope>
+            <systemPath>${steam.path}/workshop/content/646570/2947433143/Fabricate.jar</systemPath>
+        </dependency>
+```
+
 To incorporate your custom items into a traditional mod, create a folder in your project's resources directory (usually located in src/main/resources subfolder) that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
 
 Call | Description
