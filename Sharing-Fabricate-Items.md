@@ -36,7 +36,7 @@ Secondly, you will need to add EUI and Fabricate as dependencies to your project
             <artifactId>extendedui</artifactId>
             <version>v1.0.0</version>
             <scope>system</scope>
-            <systemPath>${Steam.path}/workshop/content/646570/2788071529/ExtendedUI.jar</systemPath>
+            <systemPath>${steam.path}/workshop/content/646570/2788071529/ExtendedUI.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>pinacolada</groupId>
@@ -46,6 +46,8 @@ Secondly, you will need to add EUI and Fabricate as dependencies to your project
             <systemPath>${steam.path}/workshop/content/646570/2947433143/Fabricate.jar</systemPath>
         </dependency>
 ```
+
+Note that this assumes that your pom.xml has a property called "steam.path". If your Steam path property is named differently, you will need to change ${steam.path} to match that property.
 
 To incorporate your custom items into a traditional mod, create a folder in your project's resources directory (usually located in src/main/resources subfolder) that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
 
