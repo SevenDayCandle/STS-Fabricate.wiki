@@ -26,7 +26,9 @@ There are two ways to share your custom items on Steam:
 
 This is the recommended method for sharing custom cards through the Workshop, as it will ensure that your bundle will contain the intended experience as it receives updates, and it also allows for the player to toggle the bundle on or off without having to unsubscribe from the mod.
 
-First off, you'll need to set up a Java project for your mod. If you are new to STS modding, I recommend starting off with https://github.com/Alchyr/BasicMod (https://github.com/DarkVexon/ProTemplate is another option for experienced modders). You will also need to be familiar with Java.
+First off, you'll need to set up a Java project for your mod. If you are new to STS modding, I recommend starting off with https://github.com/Alchyr/BasicMod (https://github.com/DarkVexon/ProTemplate is another option for experienced modders). You will also need to be familiar with Java. The rest of these steps will also assume that you are using JetBrains IntelliJ, the IDE recommended by BasicMod.
+
+### Adding Fabricate as a dependency
 
 Secondly, you will need to add EUI and Fabricate as dependencies to your project's pom.xml file. Assuming that you are subscribed to EUI and Fabricate on Steam, this can be done by adding the following to the "dependencies" section of your pom.xml file:
 
@@ -48,6 +50,10 @@ Secondly, you will need to add EUI and Fabricate as dependencies to your project
 ```
 
 Note that this assumes that your pom.xml has a property called "steam.path". If your Steam path property is named differently, you will need to change ${steam.path} to match that property.
+
+You will also need to restart your IDE after adding these new dependencies. If they are still not detected after restarting, you will need to invalidate your IDE's file caches (in JetBrains, go to File -> Invalidate Caches).
+
+### Loading Custom Items
 
 To incorporate your custom items into a traditional mod, create a folder in your project's resources directory (usually located in src/main/resources subfolder) that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
 
