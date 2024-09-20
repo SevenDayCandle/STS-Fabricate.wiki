@@ -3,6 +3,7 @@
 # Exporting Custom Items
 
 Saved custom items are located in a subdirectory in your game folder called `custom`. This folder is split into further subfolders named after the types of items they hold. In each folder, there will be two files corresponding to your item whose name is equivalent to that item 's ID: a JSON file containing the actual data, and a PNG file containing the item 's image.
+- {path to your STS installation}/custom/augments: Contains custom augments
 - {path to your STS installation}/custom/blights: Contains custom blights
 - {path to your STS installation}/custom/cards: Contains custom cards
 - {path to your STS installation}/custom/potions: Contains custom potions
@@ -65,6 +66,8 @@ PCLCustomPotionSlot.addProvider | For custom potions
 PCLCustomBlightSlot.addProvider | For custom blights
 PCLCustomPowerSlot.addProvider | For custom powers
 PCLCustomAugmentSlot.addProvider | For custom augments
+PCLCustomFlagInfo.addProvider | For custom flags
+PCLCustomLoadoutInfo.addProvider | For custom loadouts
 
 All of the above methods require the following arguments:
 Name | Type | Description
