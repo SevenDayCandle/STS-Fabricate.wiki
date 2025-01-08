@@ -56,7 +56,7 @@ You will also need to restart your IDE after adding these new dependencies. If t
 
 ### Loading Custom Items
 
-To incorporate your custom items into a traditional mod, create a folder in your project's resources directory (usually located in src/main/resources subfolder) that contains a single type of entity (i.e. cards, relics, potions) along with their images. In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
+To incorporate your custom items into a traditional mod, create a folder in your project's resources directory that contains a single type of entity (i.e. cards, relics, potions). In your code, you will then want to call one of the following methods, depending on what type of entity you are loading:
 
 Call | Description
 --- | ---
@@ -77,7 +77,11 @@ path | String | The path to the folder (relative to your mod's resources folder)
 
 These methods MUST be called before BaseMod's PostInitializeSubscriber hooks are called, as the custom items will be loaded in Fabricate's PostInitializeSubscriber hook. A good place to make this call is at the place where you add your subscribers to BaseMod. In the BasicMod template, this is done in the constructor in BasicMod.java.
 
-Below is an example of what this would look like in BasicMod.java from a BasicMod template, assuming that your custom cards are located in the "basicmod/custom/cards" in your resources folder:
+These methods will automatically search the provided folders for JSON files to load. For each JSON file discovered, they will then try to search in that same folder for a PNG file with the same name to load as its image.
+
+For example, if your custom cards are in the "src/main/resources/basicmod/custom/cards" folder (relative to your project root directory), you would invoke PCLCustomCardSlot.addProvider with "basicmod/custom/cards" as the path argument. 
+
+Below is an example of what this would look like in BasicMod.java from a BasicMod template:
 ```
     public BasicMod() {
         BaseMod.subscribe(this);
@@ -85,6 +89,10 @@ Below is an example of what this would look like in BasicMod.java from a BasicMo
         PCLCustomCardSlot.addProvider(modID, "basicmod/custom/cards"); // This line was added
     }
 ```
+
+And if your cards had images, they would be in the same directory like this:
+![image](https://github.com/user-attachments/assets/7f03ad89-d047-46a6-913b-980683b35297)
+
 
 ## Method 2: Loose Folder (Not Recommended)
 
