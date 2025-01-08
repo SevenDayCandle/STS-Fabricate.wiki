@@ -79,7 +79,7 @@ These methods MUST be called before BaseMod's PostInitializeSubscriber hooks are
 
 These methods will automatically search the provided folders for JSON files to load. For each JSON file discovered, they will then try to search in that same folder for a PNG file with the same name to load as its image.
 
-For example, if your custom cards are in the "src/main/resources/basicmod/custom/cards" folder (relative to your project root directory), you would invoke PCLCustomCardSlot.addProvider with "basicmod/custom/cards" as the path argument. 
+For example, if your custom cards are in the "src/main/resources/basicmod/custom/cards" folder (relative to your project root directory), you would invoke PCLCustomCardSlot.addProvider with "basicmod/custom/cards" as the path argument. Note the omission of "src/main/resources".
 
 Below is an example of what this would look like in BasicMod.java from a BasicMod template:
 ```
